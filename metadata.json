@@ -1,0 +1,6 @@
+{
+  "name": "MI DIARIO EMOCIONAL DIGITAL",
+  "description": "Diario emocional digital organizado en 4 momentos y un módulo de reflexión final con 6 componentes socioemocionales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
